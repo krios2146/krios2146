@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Vladimir Kidiaev&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 123, Total Commits  (last year) : 456, Total PRs: 148, Merged PRs Percentage: 93.24, Total Issues: 53, Contributed to (last year): 17</desc>
+        <desc id="descId">Total Stars Earned: 123, Total Commits  (last year) : 456, Total PRs: 149, Merged PRs Percentage: 93.29, Total Issues: 54, Contributed to (last year): 17</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 53.77951236731885;
+        stroke-dashoffset: 53.536593427790145;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >148</text>
+      >149</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >93.24 %</text>
+      >93.29 %</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >53</text>
+      >54</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
